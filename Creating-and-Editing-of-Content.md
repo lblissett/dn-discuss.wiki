@@ -19,13 +19,19 @@ Upon clicking on translate, a page showing tebale with translations appears and 
 
 # Specifically for a Content Type...
 
-### Events, News, Pages
+### Events, News
 
 Available to all registered users.
 
-### DN-Events, Board Members
+### DN-Events, Board Members, Pages
 
 Available only to site-admins.
+
+DN-events are promoted on the top of the homepage, otherwise appear side-to-side in the listing of events.
+
+Board members present an orthogonal identity concept to that of user. (There is a wiki page on identity concepts.) The listing is available at https://discourseanalysis.net/board-members and new ones can be created at https://discourseanalysis.net/node/add/board_member
+
+Pages are very simple but allow you to enter any free form content. They are not immediately accessible from the site, their link needs to be included somewhere first - in an Event, News or some other Page. 
 
 ### ...other
 
