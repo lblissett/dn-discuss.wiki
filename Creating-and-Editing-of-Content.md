@@ -19,18 +19,16 @@ Upon clicking on translate, a page showing tebale with translations appears and 
 
 # Specifically for a Content Type...
 
-### Events
+### Events, News, Pages
 
-### DN-Events
+Available to all registered users.
+
+### DN-Events, Board Members
+
 Available only to site-admins.
 
-### News
-
-### Pages
-
-### Board Members
-
 ### ...other
+
 It is not possible to set up access rights in such a way, that you would be shown only data-types which are relevant for you.
 
 Please do not touch types you don't know their purpose or are unsure of. Many of those contain settings, which could disrupt the operating of the webpage. Reverting to an older state is a tedious task and not always possible.
