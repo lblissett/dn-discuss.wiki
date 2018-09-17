@@ -30,6 +30,7 @@ Available only to site-admins.
 
 ### Board Members
 
-### other
+### ...other
 It is not possible to set up access rights in such a way, that you would be shown only data-types which are relevant for you.
+
 Please do not touch types you don't know their purpose or are unsure of. Many of those contain settings, which could disrupt the operating of the webpage. Reverting to an older state is a tedious task and not always possible.
