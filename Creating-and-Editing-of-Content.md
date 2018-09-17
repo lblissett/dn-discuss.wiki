@@ -19,7 +19,7 @@ Upon clicking on translate, a page showing tebale with translations appears and 
 
 # Specifically for a Content Type...
 
-### Events, News
+### Events, News, Groups
 
 Available to all registered users.
 
